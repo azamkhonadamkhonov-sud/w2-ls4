@@ -9,7 +9,7 @@ const emptyUser = {
   name: "",
   city: "",
   phone: "",
-  status: fal,
+  status: false,
 }
 
 export default function App() {
